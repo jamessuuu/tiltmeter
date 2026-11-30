@@ -190,5 +190,17 @@
     "runGroupId": "rg-20261123-1",
     "runnerBehaviorVersion": 1,
     "status": "skipped"
+  },
+  {
+    "at": "2026-11-30T12:56:49.836Z",
+    "cells": [],
+    "costUsd": 0,
+    "harnessCommit": "a3054a3c621de198776677aa098066296fd77508",
+    "hash": "sha256:76a46b4f10bf3575184094a11d1725a8ae588f3ce020b31db27c11833ac1fcfd",
+    "prevHash": "sha256:4ecfc910c434ac7dbe83a857d7d3f664e21581c465098135b8593d52fb68f983",
+    "reason": "ANTHROPIC_API_KEY not set",
+    "runGroupId": "rg-20261130-1",
+    "runnerBehaviorVersion": 1,
+    "status": "skipped"
   }
 ]
